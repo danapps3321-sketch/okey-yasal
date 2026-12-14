@@ -20,7 +20,7 @@
       </nav>
       <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
       <p class="alt-baslik">Okey Burcu (Android, paket adı <code>com.okeyoyun.okey</code>) · Geliştirici: Dana apps</p>
-      <p class="tarih">Son güncelleme ve yürürlük: <time datetime="2026-12-12">12 Aralık 2026</time></p>
+      <p class="tarih">Son güncelleme ve yürürlük: <time datetime="2026-12-14">14 Aralık 2026</time></p>
     </header>
 
     <main id="icerik">
@@ -31,7 +31,7 @@
           <li>Sunucuda hesabını, çip bakiyeni, çip hareketlerini ve oyun ilerlemeni tutarız. Bunlar hesabını silene kadar saklanır.</li>
           <li>Sohbet mesajları masadaki oyunculara anlık iletilir ve veritabanına kaydedilmez; yalnızca biri şikâyet ederse o masanın son mesajlarının bir kopyası incelemek için 180 gün saklanır.</li>
           <li>IP adresini kalıcı olarak saklamayız. Hile ve kötüye kullanımı önlemek için yalnızca kısa süreli ve geri çevrilemeyen özetler kullanırız.</li>
-          <li>Konumuna, rehberine, kamerana, mikrofonuna ya da dosyalarına erişmeyiz. Verini satmayız.</li>
+          <li>Konumuna, rehberine, kamerana ya da dosyalarına erişmeyiz. Mikrofonu yalnızca masada “Bas konuş”a dokunduğunda, konuştuğun sürece kullanırız; sesin kaydedilmez, yalnızca o masadakilere canlı iletilir. Verini satmayız.</li>
           <li>Sunucumuz Almanya'da (Frankfurt) çalışır; bu nedenle verilerin yurt dışında tutulur (bkz. <a href="#aktarim">13. madde</a>).</li>
           <li>Hesabını uygulama içinden istediğin an silebilir ya da e-postayla silinmesini isteyebilirsin: <a href="hesap-silme.html">Hesap ve veri silme</a>.</li>
         </ul>
@@ -44,7 +44,7 @@
             <ol>
               <li><a href="#sorumlu">Bu metin kimin, neyi kapsar</a></li>
               <li><a href="#veriler">Hangi verileri işliyoruz</a></li>
-              <li><a href="#sohbet">Sohbet mesajları</a></li>
+              <li><a href="#sohbet">Sohbet mesajları ve bas-konuş</a></li>
               <li><a href="#gorunen">Diğer oyuncuların görebildikleri</a></li>
               <li><a href="#eklenecek">Eklenecek özellikler: Google ile giriş, satın alma, reklam</a></li>
               <li><a href="#saklama">Saklama süreleri</a></li>
@@ -89,6 +89,7 @@
         <li><strong>Çip bakiyesi ve çip hareketleri defteri:</strong> Her çip değişimi neden (ör. hoş geldin hediyesi, masa giriş ücreti, iade, el kazancı, günlük ödül, görev ödülü, hediye) ve ilgili masa bilgisiyle birlikte kaydedilir. Bakiyenin doğru tutulması ve itirazların incelenebilmesi için gereklidir. Masada ödediğin giriş ücreti, el bitene ya da iade edilene kadar ayrıca bir emanet kaydında (masa, el numarası, tutar, zaman) tutulur: sunucu beklenmedik biçimde kapanırsa harcanmamış girişin sana iade edilebilmesi içindir; el sonunda ya da iadede kendiliğinden silinir. Defterin bakiyeyle tutarlılığı düzenli olarak otomatik denetlenir.</li>
         <li><strong>Oyun istatistikleri ve sıralama puanları:</strong> Oynanan ve kazanılan el sayısı, bitiş türleri, haftalık ve aylık sıralama kayıtları gibi.</li>
         <li><strong>Görev, günlük ödül ve giriş serisi durumu.</strong></li>
+        <li><strong>Sportmenlik puanı:</strong> El sonunda diğer oyuncuların sana verdiği “İyi oyundu” sayısı. Aynı oyuncu aynı gün içinde en çok bir kez sayılır; bunu sağlamak için o günün tarihi ve o gün puan veren oyuncuların Oyuncu Kimlikleri (en çok 400) hesabına bağlı tutulur ve ertesi gün ilk puanda silinir. Puan profil kartında “Sportmen” rozeti olarak görünür.</li>
         <li><strong>Envanter:</strong> Çiple aldığın ıstaka karakterleri gibi sanal öğeler.</li>
         <li><strong>VIP durumu</strong> (uygulamada satın alma özelliği eklendiğinde, bkz. <a href="#eklenecek">5. madde</a>).</li>
         <li><strong>Masa sırasında:</strong> Seçtiğin hazır avatarın numarası ve ıstaka karakterin masaya katılırken sunucuya gönderilir ve yalnızca o masa süresince kullanılır.</li>
@@ -98,12 +99,14 @@
       <ul>
         <li><strong>IP adresi:</strong> Sunucuya bağlandığında IP adresin bağlantının doğası gereği sunucuya ulaşır. Ham IP adresini veritabanına yazmayız. Aşırı sık giriş ve şifre sıfırlama denemelerini ve aşırı hata raporu gönderimini sınırlamak için yalnızca sunucu belleğinde ve kısa süre tutulur: bizim hız sınırlarımızda en çok 15 dakika, hata raporu sınırında en çok yaklaşık 1 saat. Sunucu yazılımının kendi yanlış şifre kilidi de IP adresini bellekte kısa süre tutar.</li>
         <li><strong>Ağ özeti:</strong> IP adresinden, sunucunun her yeniden başlatılışında değişen gizli bir anahtarla geri çevrilemeyen kısa bir özet üretilir. Bu özetle aynı ağdan bağlanan oyuncuların aynı masaya oturtulması (danışıklı oyun) ve çok sayıda hesap açılarak hoş geldin hediyesi toplanması sınırlanır. Özet sunucu belleğinde tutulur: masada oturduğun sürece o masanın bilgisinde, hoş geldin sınırı için de en çok 24 saat. Ayrıca şifre sıfırlama kayıtlarına yazılır (aşağıda; en çok 30 gün). Anahtar değiştiğinde eski özetler hiçbir IP adresiyle eşleştirilemez.</li>
+        <li><strong>Çoklu hesap izi:</strong> Aynı kişinin çok sayıda hesap açıp başlangıç ve günlük çiplerini masa ya da hediye yoluyla tek hesapta toplamasını incelemek için hesabına bağlı en çok 12 iz tutulur. İki tür iz vardır: (1) uygulama kurulumunun bildirim belirtecinin tek yönlü özeti (belirtecin kendisi değil) ve (2) bağlandığın ağın (IP adresi; IPv6'da ilk 64 bit) ve uygulama ve cihaz özetinin (platform, telefon üreticisi ve modeli, Android sürümü, bellek) gizli bir anahtarla üretilen, geri çevrilemeyen özeti. IP adresinin kendisi yazılmaz. Her iz günde en çok bir kez güncellenir; son 90 gün içinde aynı izi paylaşan hesaplar yalnızca yetkili yönetici incelemesinde birlikte gösterilir. İz kesin hüküm değildir: aynı evde ya da aynı ağda oynayan farklı kişiler olabileceği için otomatik yaptırıma yol açmaz; karar insan incelemesiyle verilir. Hesabını silince izler de hemen silinir.</li>
         <li><strong>Şifre sıfırlama istekleri:</strong> “Şifremi unuttum” dediğinde isteğin zamanı, ağ özeti ve e-posta kayıtlıysa ilgili Oyuncu Kimliği kaydedilir. E-posta adresinin kendisi bu kayda yazılmaz; yalnızca tek yönlü özeti (SHA-256) anahtar olarak kullanılır. E-posta özeti ayrıca hız sınırı için bellekte en çok yaklaşık 1 saat tutulur. Yanıt, e-posta kayıtlı olsa da olmasa da aynıdır. Kayıt, son istekten 30 gün sonra sunucu tarafından kendiliğinden silinir.</li>
         <li><strong>Sohbet engel listesi:</strong> Engellediğin oyuncuların listesi (Oyuncu Kimliği, o anki kullanıcı adı ve engelleme zamanı) hesabına bağlı olarak sunucuda saklanır; engellenen oyuncu için de “bu oyuncu tarafından engellendi” kaydı tutulur ki Oyun Bul ikinizi aynı masaya oturtmasın. Listeyi Ayarlar → Engellenenler'den görebilir ve engeli kaldırabilirsin. Engellenen oyuncuya bildirim gitmez.</li>
         <li><strong>Sohbet cezası durumu:</strong> Otomatik süzgece (küfür; bağlantı, telefon numarası, IBAN, çip satışı gibi dolandırıcılık kalıpları) takılan son mesajlarının zamanları (yalnızca son 10 dakikadakiler hesaba katılır; daha eskileri bir sonraki ihlalde silinir) ve verilmiş süreli sohbet kısıtlamasının basamağı ve bitişi hesabına bağlı tutulur. Kısıtlama yalnızca süzgece takılan mesaj sayısına göre verilir (10 dakikada 3 mesaj: 10 dakika, sonra 1 saat, sonra 24 saat; son kısıtlamanın üzerinden 7 gün geçtiyse basamak baştan başlar); başka oyuncuların şikâyetleri kısıtlamaya otomatik yol açmaz. Hesabını silince bu kayıt da silinir.</li>
         <li><strong>Şikâyetler:</strong> Bir oyuncuyu şikâyet ettiğinde (ya da biri seni şikâyet ettiğinde) kaydedilir: şikâyet edenin ve edilenin Oyuncu Kimliği ve kullanıcı adı, seçilen neden, masa ve salon bilgisi, zaman ve o masada sunucunun iletmiş olduğu son en çok 30 sohbet mesajının kopyası (yazanın kullanıcı adı ve Oyuncu Kimliğiyle). Şikâyet edilene kimin şikâyet ettiği söylenmez. Kayıt yalnızca topluluk kurallarına aykırılığı incelemek için kullanılır ve 180 gün sonra kendiliğinden silinir.</li>
         <li><strong>Sunucu teknik kayıtları (log):</strong> Oyun sunucusu yazılımı ve veritabanı hata ve işlem kayıtları tutar. Bu kayıtlarda Oyuncu Kimliği, zaman ve hata bilgisi yer alır; bazı bağlantı hatalarında IP adresi de yer alabilir.</li>
         <li><strong>Uygulama hata raporu:</strong> Uygulamada beklenmedik bir hata olursa ve oturumun açıksa, uygulama bunu kendi sunucumuza kısa bir rapor olarak gönderir: hatanın türü ve kısa açıklaması, hatanın oluştuğu kod satırları (yığın izi), uygulama sürüm numarası ve platform (ör. Android). Rapora Oyuncu Kimliğin, kullanıcı adın, e-postan ya da cihaz kimliğin eklenmez. Hata açıklaması nadiren ekranda işlenen veriden kısa bir parça içerebilir; bu yüzden sunucu rapordaki e-posta biçimli ifadeleri, hesap kimliği biçimli dizileri, tırnak içindeki metinleri ve 7 ve daha fazla haneli sayıları yazmadan önce maskeler. Raporlar yalnızca sunucu teknik kayıtlarına (log) yazılır ve hataları düzeltmek için kullanılır. Uygulamanın her açılışında en çok 5 rapor gönderilir; aşırı rapor gönderimini sınırlamak için Oyuncu Kimliğin ve IP adresin sunucu belleğinde en çok yaklaşık 1 saat tutulur, rapora ya da kayıtlara yazılmaz. Üçüncü taraf çökme raporlama ya da analiz (analytics) aracı kullanmayız. Android ayarlarında izin verdiysen Google Play, çökme ve performans bilgilerini kendisi toplayıp bize toplu istatistik olarak gösterebilir; bu Google'ın gizlilik politikasına tabidir.</li>
+        <li><strong>Uygulama ve cihaz özeti:</strong> Oturumun açıkken uygulama her açılışta sunucuya uygulama sürüm numarasını, platformu (ör. Android), telefonunun üreticisini ve modelini (ör. "samsung SM-A546E"), Android sürümünü ve toplam bellek miktarını gönderir. Bu bilgi hesabına bağlı olarak saklanır ve yalnızca uygulamanın hangi telefonlarda ve sürümlerde kullanıldığını toplu olarak görmek (uyumluluk sorunlarını bulmak, güncellemeleri planlamak) için kullanılır. Telefonunun donanım kimliği, IMEI numarası, seri numarası ya da reklam kimliği gönderilmez.</li>
       </ul>
 
       <h3>2.4 Cihazında tutulanlar</h3>
@@ -111,23 +114,24 @@
 
       <h3>2.5 Toplamadıklarımız</h3>
       <ul>
-        <li>Konum, rehber, fotoğraf, kamera, mikrofon ve dosya erişimi yoktur.</li>
+        <li>Konum, rehber, fotoğraf, kamera ve dosya erişimi yoktur. Mikrofon izni yalnızca bas-konuş için, masada “Bas konuş”a ilk dokunduğunda istenir; vermezsen oyunun geri kalanı aynen çalışır (bkz. 3).</li>
         <li>Adın soyadın, telefon numaran, kimlik numaran ya da adresin istenmez.</li>
         <li>Sağlık, din, etnik köken gibi özel nitelikli kişisel veriler işlenmez.</li>
         <li>Pazarlama e-postası ya da SMS gönderilmez.</li>
         <li>Verilerini satmayız ve başkalarının reklam profillerine aktarmayız.</li>
       </ul>
 
-      <h2 id="sohbet">3. Sohbet mesajları</h2>
+      <h2 id="sohbet">3. Sohbet mesajları ve bas-konuş</h2>
       <p>Masada yazdığın mesajlar sunucu üzerinden o masadaki oyunculara anlık olarak iletilir. Masayı izleyenlerin sohbeti yalnızca izleyiciler arasında, kısa bir gecikmeyle iletilir. Mesajlar veritabanına yazılmaz. Masa açıkken, şikâyet edilirse incelenebilmesi için o masada iletilen son en çok 30 mesaj sunucu belleğinde tutulur ve masa kapanınca silinir. Masadaki oyuncuların telefonlarında, masa açıkken son mesajlar gösterilir.</p>
       <p>Mesajlar gönderilmeden önce sunucuda otomatik bir süzgeçten geçer: 90 karakterden uzun, boş ya da küfür içeren mesajlar ve bağlantı (internet adresi), telefon numarası, IBAN ya da çip satışı içeren mesajlar iletilmez. Kısa sürede süzgece art arda takılan hesabın sohbeti süreli olarak kapatılır (bkz. 2.3, sohbet cezası). Bir oyuncuyu engellediğinde onun mesajları sana gönderilmez; bir oyuncuyu susturduğunda onun mesajları yalnızca senin telefonunda, o masada gizlenir (sunucuya bir şey gönderilmez).</p>
+      <p><strong>Bas-konuş (sesli konuşma):</strong> Masada “Bas konuş”a dokunduğunda mikrofonun açılır; yeniden dokunduğunda, süre dolduğunda ya da birkaç saniye konuşma sesi algılanmadığında kapanır. Uygulama arka plana geçerse mikrofon hemen kapanır. Sesin telefonunda sıkıştırılır ve yalnızca konuşurken, sunucu üzerinden o masadaki oyunculara canlı iletilir. Ses <strong>hiçbir yerde kaydedilmez ve saklanmaz</strong>: ne telefonunda ne sunucuda dosyaya ya da veritabanına yazılır; sunucu yalnızca anında iletir. Masada aynı anda tek kişi konuşabilir. Ad kartının altındaki mikrofon işaretine dokunarak bir oyuncunun sesini kapattığında, sunucu o oyuncunun sesini sana iletmez (bu seçim yalnızca o masa için sunucu belleğinde tutulur). Sesli rahatsız edilirsen oyuncuyu “Sesli rahatsız etme” nedeniyle şikâyet edebilirsin; ses kaydı olmadığı için şikâyetle birlikte ses değil, yalnızca şikâyet kaydı ve masadaki son yazılı mesajlar incelenir.</p>
       <p>Bir oyuncuyu şikâyet ettiğinde, şikâyetin ve o masanın son mesajlarının kopyası incelenmek üzere 180 gün saklanır (bkz. 2.3, şikâyetler). Sohbette telefon numarası, adres gibi kişisel bilgilerini paylaşmamanı öneririz.</p>
 
       <h2 id="gorunen">4. Diğer oyuncuların görebildikleri</h2>
       <ul>
         <li>Masadaki oyuncular ve izleyiciler: kullanıcı adın, avatarın, ıstaka karakterin, VIP rozetin (varsa), sohbet mesajların, attığın hediyeler ve oyundaki hamlelerin.</li>
         <li>Masa listesinde: kilitli olmayan masalarda oturan oyuncuların kullanıcı adları.</li>
-        <li>Profil kartında (masada adına dokunan oyunculara): kullanıcı adın, avatarın, seviyen, üyelik ayın, seçtiysen şehrin, gizlemediysen oyun istatistiklerin (oynanan el, kazanma oranı, bitiş türleri, en uzun seri, en büyük kazanç, son 10 el) ve hediye vitrinin. Şehir, istatistik gizleme ve hediye alma ayarlarını Profil ayarları'ndan değiştirebilirsin.</li>
+        <li>Profil kartında (masada adına dokunan oyunculara): kullanıcı adın, avatarın, seviyen, üyelik ayın, seçtiysen şehrin, gizlemediysen oyun istatistiklerin (oynanan el, kazanma oranı, bitiş türleri, en uzun seri, en büyük kazanç, son 10 el), hediye vitrinin ve Sportmen rozetin (puanın yeterliyse). Şehir ve istatistik gizleme ayarlarını Profil ayarları'ndan değiştirebilirsin. Masada herkes herkese hediye gönderebilir; engellediğin oyuncu sana hediye gönderemez.</li>
         <li>Sıralama tablolarında: kullanıcı adın ve puanın.</li>
         <li>E-posta adresin ve çip hareketlerin diğer oyunculara gönderilmez. Oyuncu Kimliğin ekranda gösterilmez; ancak sıralama ve masa verisinin parçası olarak diğer oyuncuların uygulamasına teknik olarak iletilir.</li>
       </ul>
@@ -159,10 +163,14 @@
           <tbody>
             <tr><th scope="row">Hesap bilgileri: Oyuncu Kimliği, kullanıcı adı, cihaz kimliği, e-posta, şifre özeti, bağlı Google kimliği</th><td>Hesabın açık olduğu sürece. Hesabını silince hemen silinir.</td></tr>
             <tr><th scope="row">Oyun verileri: çip bakiyesi, çip hareketleri defteri, istatistikler, görevler, envanter, VIP durumu, sıralama kayıtları</th><td>Hesabın açık olduğu sürece. Hesabını silince hemen silinir.</td></tr>
+            <tr><th scope="row">Uygulama ve cihaz özeti (sürüm, platform, telefon üreticisi ve modeli, Android sürümü, bellek)</th><td>Hesabın açık olduğu sürece; her açılışta güncellenir. Hesabını silince hemen silinir.</td></tr>
+            <tr><th scope="row">Birlikte oynama sayaçları (danışıklı oyun incelemesi: aynı masada oynanan el, kazanılan el, birbirine gönderilen hediye toplamı)</th><td>Gün bazında en çok 30 gün; sonra kendiliğinden silinir.</td></tr>
             <tr><th scope="row">Sohbet mesajları</th><td>Veritabanına yazılmaz; masa açıkken son 30 mesaj sunucu belleğinde, masa kapanınca silinir.</td></tr>
             <tr><th scope="row">Şikâyet kayıtları (son mesajların kopyası dahil)</th><td>180 gün; sonra kendiliğinden silinir. Kayıtta adı ya da mesajı geçen oyuncu hesabını silse de inceleme amacıyla bu süre dolana kadar saklanır.</td></tr>
             <tr><th scope="row">Sohbet engel listesi, sohbet cezası durumu</th><td>Hesabın açık olduğu sürece (engeli kaldırınca o satır hemen silinir). Hesabını silince hemen silinir; başkalarının listesindeki seninle ilgili satırlar da silinir.</td></tr>
             <tr><th scope="row">Ham IP adresi (hız sınırı)</th><td>Veritabanına yazılmaz; yalnızca bellekte, bizim hız sınırlarımızda en çok 15 dakika, hata raporu sınırında en çok yaklaşık 1 saat.</td></tr>
+            <tr><th scope="row">Çoklu hesap izi (kurulum özeti; ağ + cihaz özeti)</th><td>Hesabın açık olduğu sürece en çok 12 iz (en yenileri kalır); eşleştirmede yalnızca son 90 gün içinde görülen izler kullanılır. Hesabını silince hemen silinir.</td></tr>
+            <tr><th scope="row">Sportmenlik puanı ve o gün puan verenler listesi</th><td>Puan hesabın açık olduğu sürece; puan verenler listesi yalnızca o gün için (ertesi gün ilk puanda silinir). Hesabını silince hemen silinir.</td></tr>
             <tr><th scope="row">Ağ özeti</th><td>Bellekte: masada oturduğun sürece, hoş geldin sınırı için en çok 24 saat. Şifre sıfırlama isteği yaptıysan o kayıtla birlikte veritabanında en çok 30 gün. Sunucu yeniden başlayınca anahtar değişir ve eski özetler eşleştirilemez hâle gelir.</td></tr>
             <tr><th scope="row">Şifre sıfırlama istek kayıtları</th><td>Son istekten itibaren en çok 30 gün; sunucu süresi dolan kayıtları saatte bir kendiliğinden siler. Hesabını silersen hesabının e-postasına ait kayıt hemen silinir. E-posta özeti hız sınırı için ayrıca bellekte en çok yaklaşık 1 saat kalır.</td></tr>
             <tr><th scope="row">Sunucu teknik kayıtları (log), uygulama hata raporları dahil</th><td>Sunucuda en çok 15 gün; sunucu yedeklerindeki kopyalar dahil en çok 30 gün.</td></tr>
@@ -224,8 +232,13 @@
             </tr>
             <tr>
               <td>Hileyi, danışıklı oyunu, çoklu hesapla ödül toplamayı ve saldırıları önlemek; hız sınırları; kurallara aykırılıkta yaptırım</td>
-              <td>İşlem güvenliği (IP adresi kısa süreli, ağ özeti, Oyuncu Kimliği, çip hareketleri)</td>
+              <td>İşlem güvenliği (IP adresi kısa süreli, ağ özeti, Oyuncu Kimliği, çip hareketleri, birlikte oynama sayaçları en çok 30 gün, çoklu hesap izi en çok 12 iz)</td>
               <td>Meşru menfaat (m.5/2-f); veri güvenliğini sağlama yükümlülüğü (m.5/2-ç, m.12)</td>
+            </tr>
+            <tr>
+              <td>Uygulamanın farklı telefonlarda düzgün çalışmasını sağlamak, uyumluluk sorunlarını bulmak, güncellemeleri planlamak</td>
+              <td>Uygulama ve cihaz özeti (uygulama sürümü, platform, telefon üreticisi ve modeli, Android sürümü, bellek)</td>
+              <td>Meşru menfaat (m.5/2-f)</td>
             </tr>
             <tr>
               <td>Şifre sıfırlama isteklerini almak ve kötüye kullanımını sınırlamak</td>
